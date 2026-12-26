@@ -127,7 +127,7 @@ export default function Home() {
       <section
         className="relative overflow-hidden text-white"
         style={{
-          backgroundImage: "url('/images/security.jpg')",
+          backgroundImage: "url('/Hls/images/security.jpg')",
           backgroundSize: "cover",
           backgroundPosition: "center center",
         }}
